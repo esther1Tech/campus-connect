@@ -4,40 +4,58 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tuition Information</title>
+  <meta name="description" content="Tuition fees per semester, payment options and student finance contact.">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-bar">
+    <div class="inner">
+      <a class="site-name" href="index.html">Campus Connect</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tuition.html" aria-current="page">Tuition</a></li>
+          <li><a href="library.html">Library</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <header class="page-header">
     <h1>Tuition Information</h1>
     <p>Plan your college expenses with the latest tuition details.</p>
   </header>
 
-  <main>
+  <main id="main">
     <section>
       <h2>Tuition Fees</h2>
       <p>Review the estimated tuition costs for the academic year.</p>
 
-      <table>
-        <thead>
-          <tr>
-            <th>Program</th>
-            <th>Tuition per Semester</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Undergraduate</td>
-            <td>$5,000</td>
-          </tr>
-          <tr>
-            <td>Graduate</td>
-            <td>$7,500</td>
-          </tr>
-          <tr>
-            <td>International Student</td>
-            <td>$9,000</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrap">
+        <table>
+          <caption>Estimated tuition per semester, by program.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Program</th>
+              <th scope="col">Tuition per Semester</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Undergraduate</td>
+              <td class="amount">$5,000</td>
+            </tr>
+            <tr>
+              <td>Graduate</td>
+              <td class="amount">$7,500</td>
+            </tr>
+            <tr>
+              <td>International Student</td>
+              <td class="amount">$9,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section>
@@ -52,7 +70,7 @@
     <section>
       <h2>Need Help?</h2>
       <p>Contact the student finance office for questions about tuition and payment.</p>
-      <a href="mailto:finance@campusconnect.edu">Email Student Finance</a>
+      <a class="button" href="mailto:finance@campusconnect.edu">Email Student Finance</a>
     </section>
   </main>
 
