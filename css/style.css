@@ -1,0 +1,170 @@
+/* Shared styles for every Campus Connect page */
+:root {
+  --brand: #1f4e79;
+  --brand-dark: #163a5a;
+  --accent: #f2b134;
+  --text: #1d2430;
+  --muted: #5a6473;
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --border: #d9dee6;
+  --radius: 8px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a { color: var(--brand); }
+a:hover { color: var(--brand-dark); }
+
+/* Skip link for keyboard users */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--surface);
+}
+
+/* Site bar and navigation */
+.site-bar {
+  background: var(--brand);
+  color: #fff;
+}
+.site-bar .inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+}
+.site-name {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+.site-name:hover { color: #fff; }
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-nav a {
+  display: block;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius);
+  color: #fff;
+  text-decoration: none;
+}
+.site-nav a:hover { background: var(--brand-dark); color: #fff; }
+.site-nav a[aria-current="page"] {
+  background: #fff;
+  color: var(--brand);
+  font-weight: 600;
+}
+
+/* Page heading */
+.page-header {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 0.5rem;
+}
+.page-header h1 { margin: 0 0 0.25rem; color: var(--brand); }
+.page-header p { margin: 0; color: var(--muted); font-size: 1.1rem; }
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 2rem;
+}
+
+section {
+  margin: 1rem 0;
+  padding: 1.25rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+section h2 { margin-top: 0; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+caption {
+  text-align: left;
+  color: var(--muted);
+  padding-bottom: 0.5rem;
+}
+th, td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+thead th { background: var(--bg); }
+td.amount { font-variant-numeric: tabular-nums; }
+
+/* Homepage cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+.card {
+  display: block;
+  padding: 1.25rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius);
+  color: var(--text);
+  text-decoration: none;
+}
+.card:hover, .card:focus { border-color: var(--brand); color: var(--text); }
+.card h2 { margin: 0 0 0.25rem; color: var(--brand); }
+.card p { margin: 0; color: var(--muted); }
+
+.button {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  background: var(--brand);
+  color: #fff;
+  text-decoration: none;
+}
+.button:hover { background: var(--brand-dark); color: #fff; }
+
+.note { color: var(--muted); font-size: 0.95rem; }
+
+footer {
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 560px) {
+  section { padding: 1rem; }
+  .page-header { padding-top: 1.25rem; }
+}
